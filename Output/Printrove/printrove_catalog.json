@@ -1,0 +1,186 @@
+{
+  "fetched_at": "2026-09-07T03:53:27.965757+00:00",
+  "categories_response": {
+    "status": "success",
+    "categories": [
+      {
+        "id": 25,
+        "name": "Men's Clothing"
+      },
+      {
+        "id": 26,
+        "name": "Women's Clothing"
+      },
+      {
+        "id": 27,
+        "name": "Kid's Clothing"
+      },
+      {
+        "id": 31,
+        "name": "Accessories"
+      }
+    ]
+  },
+  "category_products": {
+    "25": {
+      "status": "success",
+      "products": [
+        {
+          "id": 460,
+          "name": "Half Sleeve Round Neck T-Shirt",
+          "gst": 5
+        },
+        {
+          "id": 461,
+          "name": "Full Sleeve Round Neck T-Shirt",
+          "gst": 5
+        },
+        {
+          "id": 463,
+          "name": "Hoodies",
+          "gst": 5
+        },
+        {
+          "id": 1012,
+          "name": "Sweatshirts",
+          "gst": 5
+        },
+        {
+          "id": 1182,
+          "name": "Polo T-shirts",
+          "gst": 5
+        },
+        {
+          "id": 1216,
+          "name": "Oversized Tshirts",
+          "gst": 5
+        },
+        {
+          "id": 1371,
+          "name": "Oversized Hoodies",
+          "gst": 5
+        },
+        {
+          "id": 1387,
+          "name": "Bomber Jacket",
+          "gst": 5
+        },
+        {
+          "id": 1407,
+          "name": "Shorts",
+          "gst": 5
+        },
+        {
+          "id": 1408,
+          "name": "Joggers",
+          "gst": 5
+        },
+        {
+          "id": 1440,
+          "name": "Premium Oversized Tshirt",
+          "gst": 5
+        },
+        {
+          "id": 1453,
+          "name": "Half Sleeve V-Neck Tshirt",
+          "gst": 5
+        }
+      ]
+    },
+    "26": {
+      "status": "success",
+      "products": [
+        {
+          "id": 462,
+          "name": "Women's Half Sleeve Round Neck T-Shirt",
+          "gst": 5
+        },
+        {
+          "id": 464,
+          "name": "Crop Tops",
+          "gst": 5
+        },
+        {
+          "id": 1087,
+          "name": "Crop Hoodies",
+          "gst": 5
+        },
+        {
+          "id": 1652,
+          "name": "Crop Tank Top",
+          "gst": 5
+        }
+      ]
+    },
+    "27": {
+      "status": "success",
+      "products": [
+        {
+          "id": 560,
+          "name": "Toddler Half Sleeve Round Neck T-Shirt",
+          "gst": 5
+        },
+        {
+          "id": 561,
+          "name": "Kids Half Sleeve Round Neck T-Shirt",
+          "gst": 5
+        }
+      ]
+    },
+    "31": {
+      "status": "success",
+      "products": [
+        {
+          "id": 824,
+          "name": "Plain Face Mask",
+          "gst": 5
+        },
+        {
+          "id": 856,
+          "name": "Mugs",
+          "gst": 5
+        },
+        {
+          "id": 857,
+          "name": "Notebooks",
+          "gst": 0
+        },
+        {
+          "id": 858,
+          "name": "Coasters",
+          "gst": 18
+        },
+        {
+          "id": 859,
+          "name": "Mouse Pads",
+          "gst": 18
+        },
+        {
+          "id": 860,
+          "name": "Posters",
+          "gst": 18
+        },
+        {
+          "id": 861,
+          "name": "Pop Grips",
+          "gst": 18
+        },
+        {
+          "id": 1207,
+          "name": "Sipper Bottles",
+          "gst": 18
+        },
+        {
+          "id": 1222,
+          "name": "Glass Phone Cases",
+          "gst": 18
+        },
+        {
+          "id": 1364,
+          "name": "Tote Bags",
+          "gst": 5
+        }
+      ]
+    }
+  }
+}

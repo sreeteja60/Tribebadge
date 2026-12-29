@@ -1,0 +1,23 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Generated mockup renders can be recreated from Designs and Templates.
+/Output/*
+!/Output/Printrove/
+/Output/Printrove/*
+!/Output/Printrove/printrove_catalog.json
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

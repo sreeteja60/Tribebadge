@@ -1,0 +1,22 @@
+{
+    "product": "Regular Tee",
+    "canvas": {
+        "width": 1592,
+        "height": 2047
+    },
+    "print_area": {
+        "center_x": 796,
+        "center_y": 760,
+        "width": 430
+    },
+    "color_rules": {
+        "White": "dark",
+        "Black": "light",
+        "Blue": "light"
+    },
+    "placement": {
+        "x": 0.5031444600280507,
+        "y": 0.44993743616033977,
+        "scale": 0.20267294222209914
+    }
+}
