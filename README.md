@@ -1,46 +1,22 @@
-# TribeBadge Mockup Factory
+# Tribe Badge
 
-A small Python desktop app for generating product mockups from artwork in `Designs/` and product images in `Templates/`.
+Source of truth for Tribe Badge designs, templates, logos, placement app, scripts, docs and catalog.
 
-## Setup
+## Structure
+- `Designs/` apparel designs (transparent black/white + placement)
+- `Templates/` hoodie/t-shirt mockup bases
+- `Logo/` brand logos
+- `App/` placement editor / mockup app
+- `designs/desk-mats/` desk-mat manifest (print/topdown/hero files, hashes)
+- `mockups/desk-mats/` desk-mat mockup manifest
+- `scripts/shopify/` Shopify/Qikink/theme automation scripts
+- `docs/` brand plan, supplier research, Instagram/Meta, trust audit, week plans
+- `catalog/` product IDs and status
 
-Use Python 3.10 or newer. From the project folder, create and activate a virtual environment, then install the dependencies:
-
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-py -m pip install -r requirements.txt
-```
-
-## Run
-
-From the project folder:
-
-```powershell
-py App\App.py
-```
-
-Generated mockups are written under `Output/`. Git ignores those generated images so the repository stays manageable. The Printrove catalog snapshot is kept under version control.
-
-## Printrove credentials
-
-The optional Printrove integration reads credentials from `TRIBEBADGE_PRINTROVE_EMAIL` and `TRIBEBADGE_PRINTROVE_PASSWORD`. Set them in your local shell; do not commit credentials or `.env` files.
-
-## Git setup
-
-The source, artwork, templates, profiles, and design placement JSON files are intended to be tracked. After installing Git, initialize and make the first commit from this folder:
-
-```powershell
-git init
-git add .
-git status
-git commit -m "Initial project import"
-```
-
-Review `git status` before committing. If you host this on GitHub, create an empty repository there, then connect it and push:
-
-```powershell
-git branch -M main
-git remote add origin <your-repository-url>
-git push -u origin main
-```
+## Rules
+- Repo = designs/templates/logos/app/scripts/docs/catalog. Shopify = live product state. Workspace = scratch.
+- Transparent artwork only on white products. Logo small bottom-right, corner fade, no overlap, no reserved strip.
+- Desk mats: 80x33cm, ₹999, Buy2 ₹1799, Buy3 ₹2499, free shipping/COD, delivery 5-10 days.
+- Returns: damaged/wrong 7-day free replacement/refund; apparel free size replacement once, no return.
+- Binary print/mockup files are large; manifest with SHA256 is tracked here. Push binaries via Git LFS/local git when adding new mats.
+- No secrets/credentials in repo.
